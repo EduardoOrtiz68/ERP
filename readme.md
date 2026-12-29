@@ -22,7 +22,7 @@ ETAPA:
 -id tablero
 -orden (ej. 1,2,3,4 etc)
 -Nombre 
--color 
+-color SW
 
 TARREAS:
 -id
