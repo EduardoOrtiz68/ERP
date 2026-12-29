@@ -10,7 +10,7 @@
     </button>
 
     <a href="#" class="font-bold text-base tracking-tight whitespace-nowrap me-2">
-        <span class="text-brand-500">Clini</span><span class="text-brand-accent">.Online</span>
+        <span class="text-brand-500">Denty</span><span class="text-brand-accent">.ERP</span>
     </a>
 
     <nav class="hidden lg:flex items-center gap-1 text-sm">
@@ -50,7 +50,7 @@
         C
     </div>
     <span class="font-bold text-lg tracking-tight">
-        <span class="text-brand-500">Clini</span><span class="text-brand-accent">.Online</span>
+        <span class="text-brand-500">Denty</span><span class="text-brand-accent">.ERP</span>
     </span>
     </a>
     <button type="button" id="close-sidebar-btn" aria-label="Cerrar menú"
