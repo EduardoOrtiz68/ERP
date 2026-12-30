@@ -89,6 +89,8 @@ VENTAS
 -total
 -fecha 
 
+-ya fue facturada true o false
+-link de facturacion 
 
 ITEMS
 -nombre

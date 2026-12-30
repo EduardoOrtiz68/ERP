@@ -36,8 +36,6 @@
     </div>
 
     <div class="flex items-center gap-3">
-    <div class="size-7 rounded-full bg-brand-500 text-white text-xs font-semibold flex items-center justify-center">EM</div>
-    </div>
 </div>
 </header>
 
