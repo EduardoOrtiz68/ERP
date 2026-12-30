@@ -32,4 +32,5 @@
 
 <?php
 include '../../../partials/notifications.php';
+include '../../../partials/pop.php';
 ?>
