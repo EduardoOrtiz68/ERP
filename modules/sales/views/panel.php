@@ -20,7 +20,7 @@
       </p>
 
       <div class="flex flex-wrap gap-3 pt-2">
-        <button type="button" onclick="openPanel('panel-derecho')"
+        <button type="button"  onclick="openPanel('panel-derecho')"
                 class="px-4 py-2 bg-brand-500 hover:bg-brand-600 text-white text-sm font-medium rounded-lg transition shadow-sm">
           Abrir Derecha (50%)
         </button>

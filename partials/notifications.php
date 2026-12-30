@@ -204,20 +204,4 @@ function showConfirm(title = '¿Estás seguro?', message = '', confirmText = 'Ac
     });
     });
 }
-
-// Ejemplo de uso para showConfirm con async/await
-async function probarConfirmacion() {
-    const confirmado = await showConfirm(
-    '¿Eliminar tarea?',
-    'Esta acción no se puede deshacer y la tarjeta se borrará permanentemente.',
-    'Sí, eliminar',
-    'Cancelar'
-    );
-
-    if (confirmado) {
-    showToast('success', 'Eliminado', 'El registro fue eliminado correctamente.');
-    } else {
-    showToast('info', 'Cancelado', 'No se realizó ningún cambio.');
-    }
-}
 </script>
