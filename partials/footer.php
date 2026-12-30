@@ -33,4 +33,5 @@
 <?php
 include '../../../partials/notifications.php';
 include '../../../partials/pop.php';
+include '../../../partials/panel.php';
 ?>
